@@ -1,0 +1,22 @@
+# Dependencies & Build Outputs
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+backend/bin/
+backend/obj/
+
+# Environment & Secrets
+.env
+frontend/.env
+*.local
+appsettings.Development.json
+
+# IDE & OS
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+.DS_Store
+Thumbs.db
